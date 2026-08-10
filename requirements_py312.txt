@@ -1,0 +1,9 @@
+# Latest version of Packages # python 3.12
+tensorflow          # auto install keras
+numpy               # auto install pandas
+tqdm
+ipykernel
+matplotlib
+scikit-learn
+torch
+seaborn
